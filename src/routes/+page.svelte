@@ -1,7 +1,8 @@
 <script>
+	import { reports } from "$lib";
 	import BackgroundAmbience from "../components/BackgroundAmbience.svelte";
-	import Report01 from "../components/documents/Report01.svelte";
 	import Grain from "../components/Grain.svelte";
+	import Report from "../components/Report.svelte";
 	import Section from "../components/Section.svelte";
 </script>
 
@@ -14,7 +15,7 @@
 			<button>CR-23387-T2S19</button>
 		</Section>
 	</div>
-	<Report01 />
+	<Report report={reports[0]} />
 	<Grain />
 </main>
 

@@ -20,6 +20,7 @@
 		-webkit-font-smoothing: none;
 		-moz-osx-font-smoothing: auto;
 		overflow: hidden;
+		height: 100%;
 	}
 
 	.content {
